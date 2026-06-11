@@ -1,0 +1,34 @@
+{
+  "backend": "tileops_flastyle_kernel",
+  "config": {
+    "threads": 32,
+    "v_tile": 8
+  },
+  "correct": true,
+  "errors": {
+    "o_max_abs": 0.0008971691131591797,
+    "o_max_rel": 0.0038326422218233347,
+    "state_max_abs": 0.000975877046585083,
+    "state_max_rel": 0.0038906929548829794
+  },
+  "profile_repeat": 3,
+  "quick_latency": {
+    "input_clone_pool": true,
+    "l2_flush": true,
+    "latency_ms": 0.0,
+    "method": "BenchmarkBase.bench_kernel",
+    "repeat": 10,
+    "timing": "CUPTI kernel-only with CUDA-event fallback",
+    "trials": 1,
+    "warmup": 2
+  },
+  "shape": {
+    "batch": 1,
+    "dim_k": 128,
+    "dim_v": 128,
+    "dtype": "bfloat16",
+    "heads": 32
+  },
+  "status": "profiled",
+  "variant_id": "serial001"
+}

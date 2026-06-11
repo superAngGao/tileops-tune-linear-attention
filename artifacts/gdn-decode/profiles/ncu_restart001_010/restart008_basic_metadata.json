@@ -1,0 +1,35 @@
+{
+  "backend": "tileops_kernel",
+  "config": {
+    "k_tile": 32,
+    "num_stages": 1,
+    "threads": 128
+  },
+  "correct": true,
+  "errors": {
+    "o_max_abs": 0.0009632706642150879,
+    "o_max_rel": 0.003874838585034013,
+    "state_max_abs": 0.0009765028953552246,
+    "state_max_rel": 0.0038910505827516317
+  },
+  "profile_repeat": 3,
+  "quick_latency": {
+    "input_clone_pool": true,
+    "l2_flush": true,
+    "latency_ms": 0.0,
+    "method": "BenchmarkBase.bench_kernel",
+    "repeat": 10,
+    "timing": "CUPTI kernel-only with CUDA-event fallback",
+    "trials": 1,
+    "warmup": 2
+  },
+  "shape": {
+    "batch": 8,
+    "dim_k": 128,
+    "dim_v": 128,
+    "dtype": "bfloat16",
+    "heads": 32
+  },
+  "status": "profiled",
+  "variant_id": "restart008"
+}

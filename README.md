@@ -7,6 +7,10 @@ The documents are research and engineering notes rather than a standalone codeba
 They record benchmark design, kernel/dispatch search spaces, correctness checks,
 NCU-guided decisions, and retrospective conclusions.
 
+It is also meant to be a resumable handoff repo: a fresh tuning session should be
+able to read the workflow notes, inspect lightweight artifacts, and continue the
+next AKO round in a TileOps checkout.
+
 ## Contents
 
 ### GQA Decode
@@ -28,6 +32,12 @@ NCU-guided decisions, and retrospective conclusions.
 - [Restart CI summary](docs/gdn-decode/restart001_010_ci_summary.md)
 - [Restart NCU summary](docs/gdn-decode/restart001_010_ncu_summary.md)
 
+### Reproduction And Artifacts
+
+- [Resume guide](reproduce/README.md)
+- [Script snapshots](scripts/README.md)
+- [GDN decode artifacts](artifacts/gdn-decode/README.md)
+
 ## Scope
 
 The current focus is on:
@@ -43,3 +53,6 @@ The current focus is on:
 Some documents reference local experiment IDs, branches, PRs, and benchmark files from
 the TileOps development workspace. Those references are preserved so the engineering
 history remains traceable.
+
+Raw NCU reports are not committed; only lightweight text summaries and metadata are
+tracked. The scripts and commands in `reproduce/` describe how to regenerate them.

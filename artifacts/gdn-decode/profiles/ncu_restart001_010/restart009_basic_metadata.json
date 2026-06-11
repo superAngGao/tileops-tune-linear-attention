@@ -1,0 +1,31 @@
+{
+  "backend": "fla",
+  "config": null,
+  "correct": true,
+  "errors": {
+    "o_max_abs": 0.000482216477394104,
+    "o_max_rel": 0.0038771035615354776,
+    "state_max_abs": 5.960464477539063e-08,
+    "state_max_rel": 0.00012460077414289117
+  },
+  "profile_repeat": 3,
+  "quick_latency": {
+    "input_clone_pool": false,
+    "l2_flush": true,
+    "latency_ms": 0.0,
+    "method": "BenchmarkBase.bench_kernel",
+    "repeat": 10,
+    "timing": "CUPTI kernel-only with CUDA-event fallback",
+    "trials": 1,
+    "warmup": 2
+  },
+  "shape": {
+    "batch": 1,
+    "dim_k": 64,
+    "dim_v": 64,
+    "dtype": "bfloat16",
+    "heads": 32
+  },
+  "status": "profiled",
+  "variant_id": "restart009"
+}
